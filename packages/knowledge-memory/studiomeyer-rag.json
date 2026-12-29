@@ -1,0 +1,21 @@
+{
+  "type": "mcp-server",
+  "name": "StudioMeyer RAG",
+  "packageName": "@toolsdk-remote/studiomeyer-rag",
+  "description": "Ask your AI questions about your documents. StudioMeyer RAG searches whole documents and shows the original passage behind each answer.",
+  "url": "https://github.com/studiomeyer-io/studiomeyer-rag",
+  "readme": "https://github.com/studiomeyer-io/studiomeyer-rag#readme",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "StudioMeyer",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rag.studiomeyer.io/mcp",
+      "auth": {
+        "type": "oauth2"
+      }
+    }
+  ]
+}
